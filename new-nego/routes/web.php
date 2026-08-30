@@ -32,6 +32,8 @@ Route::get('/pricing', [PricingController::class, 'index'])->name('pricing.index
 | To connect the backend: point each name at your real controller and pass the
 | payload down; the Blade markup does not change.
 */
+Route::view('/ui-kit', 'ui-kit')->name('ui-kit');
+
 Route::view('/login', 'auth.login')->name('auth.login');
 Route::view('/register', 'auth.register')->name('auth.register');
 Route::view('/forgot-password', 'auth.forgot-password')->name('auth.forgot');
